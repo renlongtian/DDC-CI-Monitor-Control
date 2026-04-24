@@ -1,0 +1,1 @@
+# 无需额外依赖 - 仅使用 Python 内置库 (tkinter + ctypes)
